@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>CertScope.Core</RootNamespace>
+    <AssemblyName>CertScope.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Demo/demo-snapshot.json" />
+  </ItemGroup>
+</Project>
