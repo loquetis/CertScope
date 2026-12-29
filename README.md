@@ -95,3 +95,8 @@ The publish command produces `CertScope.exe`.
 - The certificate store tab reads the stores Windows exposes to this process. It does not inventory other machines.
 - CertScope does not renew certificates or send mail. The exit code is the hook for a scheduler or monitoring job.
 - `--demo` opens the window with fictional Harborline results and does not use the network. It is there for screenshots, not for a real inventory. If the machine cannot mint a certificate (the Windows crypto provider returns an error), CertScope uses a packaged copy of that same sample.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and submit pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+

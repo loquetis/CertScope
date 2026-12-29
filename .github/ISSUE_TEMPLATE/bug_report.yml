@@ -1,0 +1,79 @@
+name: Bug report
+description: Report a problem with CertScope
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as you can.
+        Do not use this form for security vulnerabilities; follow the [security policy](https://github.com/loquetis/CertScope/security/policy) instead.
+  - type: input
+    id: version
+    attributes:
+      label: CertScope version
+      description: Shown in the app title or by running `CertScope.exe --version`.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      description: CertScope is a Windows 10/11 x64 app. Choose the system where you ran it.
+      options:
+        - Windows 11 x64
+        - Windows 10 x64
+        - Other Windows
+        - Other (please describe in Additional context)
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How were you running CertScope?
+      options:
+        - Desktop app
+        - Command line
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the endpoint, port, or command line if relevant.
+      placeholder: |
+        1. Open CertScope
+        2. Add host ...
+        3. Click Check all
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste error text, CLI output, or attach screenshots. If the app crashed, include `%TEMP%\CertScope-error.txt` if it exists.
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that helps, such as proxy, firewall, or a sample endpoint list with secrets removed.
+    validations:
+      required: false
